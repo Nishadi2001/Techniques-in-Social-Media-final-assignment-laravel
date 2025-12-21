@@ -1,3 +1,8 @@
+Laravel Web Application with Google Login Authentication
+
+This is a Laravel web application that integrates Google Login authentication through the Google Cloud API. During this project, I learned to configure the Laragon environment, set up routes, controllers, and models, and implement secure OAuth 2.0 login. I also solved issues related to redirect URIs, SSL certificates, and database migrations. This experience enhanced my understanding of Laravel framework, API integration, debugging, and overall web application development.
+
+
 <p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
 
 <p align="center">
